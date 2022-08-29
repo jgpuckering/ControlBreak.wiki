@@ -4,7 +4,7 @@
 
 Many years ago I developed a prototype of this module, which was inspired by features found in 4GL reporting languages tracing back to the days of RPG.  At the time it was mainly a learning exercise in coding perl modules, and though I intended to release it to CPAN I had a full time job and never found the time.
 
-Fast forward to 2019 and I find myself retired and becoming interested in climate and weather.  So, as a hobby project, I began developing a script for accessing weather data from the Global Historical Climatology Network (GHCN) database that is maintained by National Oceanic and Atmospheric research Agency (NOAA).
+Fast forward to 2019 and I find myself retired and becoming interested in climate and weather.  So, as a hobby project, I began developing a script for accessing weather data from the Global Historical Climatology Network (GHCN) database that is maintained by National Oceanic and Atmospheric Administration (NOAA).
 
 Three years and lots of evolution later, I figure it's time to repackage the script as a set of modules and application scripts and release it to CPAN.  The bundle consists of a set of library modules and two applications, called ghcn_fetch and ghcn_extremes.  The former retrieves weather data based on selection criteria.  The latter can process that data and find extreme heat or cold waves.
 
