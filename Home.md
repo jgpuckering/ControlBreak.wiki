@@ -15,3 +15,12 @@ To write ghcn_extremes I needed to do some control break processing.  At first I
 Another inspiration behind rewriting ControlBreak was to make use of Paul Evan's module Object::Pad.  I've used Moose and Moo with some success, but I recently gave Object::Pad a whirl and love it -- warts and all.  The OO syntax is clean and simple.  For the most part, it works like a charm -- the only drawback being that because it uses syntax filters typos can sometimes lead to a lot of unnecessary error messages.  Nonetheless, I see this syntax as the direction of perl OO and figure that once these features are moved into perl itself these error reporting issues will go away.  In the meantime, it's been fun to experiment with a proper-looking perl OO syntax.
 
 If you haven't tried Object::Pad, I recommend you give it a go.
+
+## Examples in the POD and in the test cases
+
+I've provided some use cases in the POD documentation, but you can also glean some from the test cases.  Specifically:
+
+* 07_synopsis.t replicates the example in the Synopsis section of the POD
+* 08_count_runs.t shows how to count consecutive sequences of identical numbers
+* 08_eof.t shows how to deal with end of file without repeating the code for your control break actions
+* 09_end_of_list.t is similar to 08_eof.t except is data is read from a list rather than a file
